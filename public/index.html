@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>سفرة | منتجات الأسر المنتجة لين بابك</title>
+  <meta name="description" content="اطلب أكل بيتي وحلويات وعطور وحرف يدوية من الأسر المنتجة، مع طلب مسبق وجدولة وقت الاستلام.">
+  <meta name="theme-color" content="#1f5a3f">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap bar">
+      <a href="#/" class="brand" aria-label="سفرة - الرئيسية">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 48 48" role="img"><path d="M24 5c-9.4 0-17 7.6-17 17 0 8.5 6.2 15.6 14.3 16.8V43h5.4v-4.2C34.8 37.6 41 30.5 41 22 41 12.6 33.4 5 24 5Z" fill="currentColor" opacity=".14"/><path d="M15 15v9m4-9v9m-2-9v17m16-17c-4 3-5 7-5 11h5v6" fill="none" stroke="currentColor" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 31c3 4 7 6 12 6s9-2 12-6" fill="none" stroke="currentColor" stroke-width="2.7" stroke-linecap="round"/></svg></span>
+        <span>سفرة</span><small class="brand-en">سفرة تجمعكم</small>
+      </a>
+      <nav id="nav" class="nav"></nav>
+    </div>
+  </header>
+  <main id="app" class="wrap" aria-live="polite"></main>
+  <div id="cartbar"></div>
+  <nav class="mobile-nav" aria-label="التنقل الرئيسي">
+    <a href="#/" class="mobile-nav-item is-active"><i data-lucide="house"></i><span>الرئيسية</span></a>
+    <a href="#/" class="mobile-nav-item" data-focus-search><i data-lucide="search"></i><span>البحث</span></a>
+    <a href="#/track" class="mobile-nav-item"><i data-lucide="package-check"></i><span>تتبع الطلب</span></a>
+    <a href="#/register" class="mobile-nav-item"><i data-lucide="store"></i><span>انضم كتاجر</span></a>
+  </nav>
+  <footer class="footer">
+    <div class="wrap">سفرة — منصة تدعم الأسر المنتجة وتوصلهم لزبائنهم بعمولة بسيطة 💚</div>
+  </footer>
+  <div id="toast" class="toast" role="status"></div>
+  <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js" defer></script>
+  <script src="/app.js" defer></script>
+</body>
+</html>
